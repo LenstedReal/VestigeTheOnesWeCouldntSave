@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><TargetFramework>net8.0</TargetFramework><OutputType>Exe</OutputType><LangVersion>9</LangVersion></PropertyGroup>
+  <ItemGroup><Compile Include="../Assets/Scripts/Stride.cs" /><Compile Include="../Assets/Scripts/Targets.cs" /><Compile Include="../Assets/Scripts/Locations.cs" /><Compile Include="../Assets/Scripts/Shift.cs" /><Compile Include="../Assets/Scripts/Layout.cs" /><Compile Include="../Assets/Scripts/Forms.cs" /></ItemGroup>
+</Project>

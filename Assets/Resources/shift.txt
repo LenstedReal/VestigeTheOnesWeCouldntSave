@@ -1,0 +1,112 @@
+Credit|Son kredi • Isıtıcı / Telefonu şarj et|Last credit • Heating / Charge phone
+Phone|Telefonu aç|Check your phone
+Leave|Veylor Freight'e git|Go to Veylor Freight
+Gate|Kapıda bekleyenlere yaklaş|Meet your old crew
+Manifest|Sevk formunu oku • VF-1703 / 03|Read manifest • VF-1703 / 03
+Inspect|VF-780 • Lastikleri ve ışıkları kontrol et|VF-780 • Check tyres and lamps
+Hitch|Beşinci tekeri kilitle|Lock the fifth wheel
+Load|3 kasayı say ve yükle|Count and load 3 crates
+Shut|Dorse kapılarını kapat|Close trailer doors
+Seal|Formdaki mührü seç|Match the seal to the manifest
+Alderwick|Alderwick • Rampa 03|Alderwick • Bay 03
+Sign|Rampayı doğrula ve imzala|Confirm bay and sign
+ToCafe|Coldwater • Yol lokantası|Coldwater • Truck stop
+Cups|Üç fincan al • Fişi incele|Collect three cups • Inspect receipt
+Rest|Laura'yı dinle • Mola kararı|Listen to Laura • Rest decision
+Return|Route 17 • Geçide devam et|Route 17 • Continue to the pass
+Receipt|Fişi yeniden okut|Scan the receipt again
+Pinecross|Pinecross • İade yükü|Pinecross • Returns
+Crates|Boş kasaları ve çizikleri incele|Examine empty cases and scratches
+Monitor|Kamera kaydını incele|Review the CCTV
+Tunnel|Tünel • Servis çıkışı|Tunnel • Service exit
+Telephone|Acil hattı aç|Pick up the emergency line
+Greyline|Greyline • Terminal|Greyline • Terminal
+Transfer|Bakım aracına geç|Switch to the utility vehicle
+Archive|4×4 • Arşiv yolunu takip et|4×4 • Follow the archive road
+Watch|Saati sevk belgesiyle eşleştir|Match the watch to the manifest
+Tape|Kaydı sonuna kadar dinle|Listen to the entire tape
+Escape|Farlar • Soldaki kapıya ulaş|Headlights • Reach the left door
+Again|Bantlı fermuar • Yeni vardiyayı kabul et|Taped zip • Take the shift again
+LastRun|Geçit • Son sevkiyat|Pass • Final delivery
+Relay|Kanıtları telsize bağla|Attach evidence to radio
+Decision|Geçitte başka biri var|Someone else is on the pass
+End|Vardiya bitti|End of shift
+heat|Isıtıcı|Heater
+charge|Şarj|Charger
+voice|Laura, telesekreter   /   Gece işi hâlâ açık. Ücretin yarısı ilk imzadan sonra.|Laura, voicemail   /   The night job is open. Half the pay after the first signature.
+live|Laura   /   Geçit kapanabilir. Yine de gelir misin?    Daniel   /   Avansı ne zaman alırım?|Laura   /   The pass could close. Are you in?    Daniel   /   When do I get the advance?
+crew|Ronan   /   Cüzdanımı…     Daniel   /   …evde unuttun. Biliyorum.     Maeve   /   O zaman bana da büyük boy.|Ronan   /   I left my wallet…     Daniel   /   …at home. I know.     Maeve   /   Make mine a large, then.
+paid|Mason   /   İmzan tamam Daniel. İlk ödemen yattı.|Mason   /   Signed off, Daniel. First payment just cleared.
+cups|Maeve   /   Altı yıldır solak olduğumu unutuyorsun.   •   02.17   /   Üç kahve. Bir müşteri.|Maeve   /   Six years and you still forget I’m left-handed.   •   02:17   /   Three coffees. One customer.
+radio|Laura   /   Tipi yaklaşıyor. Biraz beklemeni öneririm.|Laura   /   Blizzard coming. I would wait a while.
+rest|Dinlen • Kamera karesi|Rest • Camera still
+go|Devam et • Kesik yayın|Keep going • Broken signal
+still|Güvenlik karesi   /   Masada üç fincan. İki sandalye boş.|Security still   /   Three cups. Two empty chairs.
+signal|Laura   /   Daniel, sen araçta tek… [parazit]|Laura   /   Daniel, you’re the only one… [static]
+again|Coldwater. Yine 02:17. Masadaki kahve hâlâ sıcak.|Coldwater. 02:17 again. The coffee is still warm.
+receipt|İADE TAMAMLANDI   /   Pinecross. Ama daha gitmedik.|RETURN COMPLETE   /   Pinecross. We haven’t been there yet.
+scratches|Ronan   /   O üç çizik senin. Eldivenle kalemi tutamıyordun, hatırladın mı?|Ronan   /   Those three scratches are yours. Couldn’t grip the pen with your gloves on, remember?
+film|Kayıtta Daniel üç fincanı da kendi taşıyor. Boş sandalyeyi ayağıyla çekiyor.|Daniel carries all three cups on camera. He nudges an empty chair out with his foot.
+keep|Kaydı sakla|Keep recording
+close|Monitörü kapat|Switch off
+line|Maeve   /   Sen konuş. Ben kapıyı tutuyorum.|Maeve   /   You talk. I’ll hold the door.
+log|Vardiya defteri   /   Tek sürücü.   “Sen konuş. Ben kapıyı tutuyorum.”|Shift log   /   Lone driver.   “You talk. I’ll hold the door.”
+time|02.17   /   Altı yıl önce. Ronan E. Kearney ve Maeve L. Doyle. Fotoğraf defterinde.|02:17   /   Six years ago. Ronan E. Kearney and Maeve L. Doyle. Check the photo in your journal.
+a|Ronan   /   Motoru açık tut, Dan. Üşüme.|Ronan   /   Keep the engine running, Dan. Stay warm.
+b|Maeve   /   Biri gelirse önce onu çıkarın.|Maeve   /   If anyone comes, get him out first.
+alert|Laura   /   Bir araç daha geçide girdi. Konum lazım.|Laura   /   Another vehicle entered the pass. We need a location.
+send|Kamera ve kaseti ekle|Attach CCTV and tape
+skip|Yalnız konum|Location only
+answer|Aracı güvene al ve yardım et|Secure truck and respond
+cut|Çağrıyı kes|Cut transmission
+RED|YİNE 02:17\n“Cüzdanımı…” Bu kez Daniel şakayı tamamlamıyor.|02:17 AGAIN\n“My wallet…” This time Daniel doesn’t finish the joke.
+SABAH|SABAH\nGeçit kapandı. Kasiyer tek fincanın sapını sola çeviriyor.|MORNING\nPass closed. The cashier turns the only cup to the left.
+TANIK|TANIKLIK\nEkip ulaştı. Daniel ifadesini kaydediyor. Evde alarmı kapatıyor.|WITNESS\nRescue on scene. Daniel records his statement. At home he turns the alarm off.
+new|Yeni oyun|New game
+resume|Devam et|Continue
+back|Menü|Menu
+settings|Ayarlar|Settings
+quit|Çıkış|Quit
+retry|Bölgeyi yeniden başlat|Reset position
+save|Kaydet|Save
+load|Yükle|Load
+wrong|Uyuşmuyor. Formu kontrol et.|Mismatch. Check the form.
+enter|E  /  Araca bin|E  /  Enter vehicle
+park|Dur • P park freni • E onayla|Stop • P parking brake • E confirm
+controls|W gaz   S fren   A/D direksiyon   R geri   P park   L far   V silecek   E in|W throttle   S brake   A/D steer   R reverse   P park   L lights   V wipers   E exit
+walk|WASD hareket   Shift koş   Ctrl eğil   F fener   E etkileşim   J defter   Esc menü|WASD walk   Shift sprint   Ctrl crouch   F torch   E use   J journal   Esc menu
+lost|Kayıt yazılamadı. Disk alanını kontrol et.|Save failed. Check disk space.
+journal|KANITLAR   /   SEVK DEFTERİ|EVIDENCE   /   FREIGHT LOG
+Wardrobe|Askıdan montunu al|Choose a coat from the rack
+workcoat|Lacivert • İş montu|Navy • Work jacket
+fieldcoat|Kehribar • Reflektörlü|Amber • High visibility
+LineTwo|İkinci ahizeyi kaldır|Pick up the second receiver
+firstline|Ahizeden kendi sesin geliyor. “Ben kapıyı tutuyorum.”|Your own voice comes down the line. “I’ll hold the door.”
+Breaker|Bakım evi • Sigortayı kaldır|Keeper’s cottage • Reset breaker
+Register|Pencere altındaki defteri oku|Read the book beneath the window
+Transmit|Masa telsizini kullan|Use the desk radio
+caretaker|Laura   /   Owen? Buraya kimse uğramıyor demiştin. Sobanın üstünde hâlâ çay var.|Laura   /   Owen? You said no one comes up here. There’s tea on the stove.
+handwriting|Laura   /   Bu benim yazım. O gece burada çalışmıyordum bile.|Laura   /   This is my handwriting. I didn’t even work here that night.
+readback|02.17   /   “Sürücü geri döndü. Kapıyı içeriden açık tutun.” Laura, Daniel'e ne iletsin?|02:17   /   “Driver turned back. Hold the door open from inside.” What should Laura tell Daniel?
+tell|Kaydı aynen oku|Read the entry
+withhold|Sadece çıkışı tarif et|Give directions only
+warned|Laura   /   Burada geri döndüğün yazıyor.    Daniel   /   Kimse bana inanmadı.|Laura   /   It says you went back.    Daniel   /   Nobody believed me.
+silent|Laura   /   Arşivin solunda servis yolu var.    Daniel   /   Sesin neden titriyor?|Laura   /   Service road, left of the archive.    Daniel   /   Why are you shaking?
+Runout|Soldaki açıklıktan kaç • Yeşil ışık|Escape left • Follow the green light
+near|Maeve   /   Dan, sola! Bariyerin arkasına!|Maeve   /   Left, Dan! Behind the barrier!
+impact|Bir an sessizlik. Aynı farlar. • Kontrol noktasına dönüldü.|A moment of silence. The same headlights. • Checkpoint restored.
+stillhere|Daniel   /   Geri dönmüşüm.   Maeve   /   Seni çıkarmaya çalışıyorduk.|Daniel   /   I did go back.   Maeve   /   We were trying to get you out.
+secondchance|Daniel   /   Bu defa kapıyı açık bırakacağım.|Daniel   /   This time I’ll leave the door open.
+deadAir|Isıtıcı durdu. Yol çizgileri de kayboldu.|The heater cut out. The lane markers are gone.
+cast|Karakterler|Characters
+rotate|Bakış açısı • A / D|Viewing angle • A / D
+full|Boydan göster|Full length
+closeup|Yakın plan|Close-up
+toVelvet|Bordo kadife ve gümüş|Burgundy velvet and silver
+toPearls|Gece mavisi ve inci|Midnight blue and pearls
+mirrorL|Sol ayna|Left mirror
+mirrorR|Sağ ayna|Right mirror
+sensitivity|Fare hassasiyeti|Mouse sensitivity
+fov|Görüş alanı|Field of view
+comfort|Hareketi azalt|Reduce motion
+viewtips|Q / X   Aynalar     C   Parkta dış kamera|Q / X   Mirrors     C   Parked exterior

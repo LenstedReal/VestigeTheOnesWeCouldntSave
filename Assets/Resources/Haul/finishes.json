@@ -1,0 +1,536 @@
+{
+  "items": [
+    {
+      "key": "paint",
+      "color": "202932",
+      "metal": 0.68,
+      "rough": 0.22,
+      "emit": 0
+    },
+    {
+      "key": "atlas0",
+      "color": "ffffff",
+      "metal": 0.0,
+      "rough": 0.56,
+      "emit": 0
+    },
+    {
+      "key": "atlas1",
+      "color": "ffffff",
+      "metal": 0.0,
+      "rough": 0.55,
+      "emit": 0
+    },
+    {
+      "key": "atlas2",
+      "color": "ffffff",
+      "metal": 0.0,
+      "rough": 0.55,
+      "emit": 0
+    },
+    {
+      "key": "atlas3",
+      "color": "ffffff",
+      "metal": 0.0,
+      "rough": 0.55,
+      "emit": 0
+    },
+    {
+      "key": "fair",
+      "color": "c78d71",
+      "metal": 0.0,
+      "rough": 0.51,
+      "emit": 0
+    },
+    {
+      "key": "warm",
+      "color": "c98266",
+      "metal": 0.0,
+      "rough": 0.55,
+      "emit": 0
+    },
+    {
+      "key": "umber",
+      "color": "8a5036",
+      "metal": 0.0,
+      "rough": 0.51,
+      "emit": 0
+    },
+    {
+      "key": "sand",
+      "color": "d69b80",
+      "metal": 0.0,
+      "rough": 0.5,
+      "emit": 0
+    },
+    {
+      "key": "tan",
+      "color": "b77857",
+      "metal": 0.0,
+      "rough": 0.52,
+      "emit": 0
+    },
+    {
+      "key": "lipfair",
+      "color": "974f4a",
+      "metal": 0.0,
+      "rough": 0.43,
+      "emit": 0
+    },
+    {
+      "key": "lipwarm",
+      "color": "9f5345",
+      "metal": 0.0,
+      "rough": 0.45,
+      "emit": 0
+    },
+    {
+      "key": "lipumber",
+      "color": "62322f",
+      "metal": 0.0,
+      "rough": 0.44,
+      "emit": 0
+    },
+    {
+      "key": "lipsand",
+      "color": "a75754",
+      "metal": 0.0,
+      "rough": 0.44,
+      "emit": 0
+    },
+    {
+      "key": "liptan",
+      "color": "824532",
+      "metal": 0.0,
+      "rough": 0.52,
+      "emit": 0
+    },
+    {
+      "key": "sclera",
+      "color": "ded2c3",
+      "metal": 0.0,
+      "rough": 0.34,
+      "emit": 0
+    },
+    {
+      "key": "hazel",
+      "color": "583719",
+      "metal": 0.0,
+      "rough": 0.21,
+      "emit": 0
+    },
+    {
+      "key": "iris",
+      "color": "2e443d",
+      "metal": 0.0,
+      "rough": 0.23,
+      "emit": 0
+    },
+    {
+      "key": "espresso",
+      "color": "2f211c",
+      "metal": 0.0,
+      "rough": 0.55,
+      "emit": 0
+    },
+    {
+      "key": "copper",
+      "color": "64311d",
+      "metal": 0.0,
+      "rough": 0.6,
+      "emit": 0
+    },
+    {
+      "key": "curl",
+      "color": "231a17",
+      "metal": 0.0,
+      "rough": 0.56,
+      "emit": 0
+    },
+    {
+      "key": "chestnut",
+      "color": "4e271b",
+      "metal": 0.0,
+      "rough": 0.57,
+      "emit": 0
+    },
+    {
+      "key": "ochre",
+      "color": "99572c",
+      "metal": 0.0,
+      "rough": 0.55,
+      "emit": 0
+    },
+    {
+      "key": "spruce",
+      "color": "29483e",
+      "metal": 0.0,
+      "rough": 0.63,
+      "emit": 0
+    },
+    {
+      "key": "lime",
+      "color": "c8cc57",
+      "metal": 0.0,
+      "rough": 0.53,
+      "emit": 0
+    },
+    {
+      "key": "wine",
+      "color": "552132",
+      "metal": 0.0,
+      "rough": 0.58,
+      "emit": 0
+    },
+    {
+      "key": "bluecoat",
+      "color": "263e54",
+      "metal": 0.0,
+      "rough": 0.67,
+      "emit": 0
+    },
+    {
+      "key": "denim",
+      "color": "282f36",
+      "metal": 0.0,
+      "rough": 0.68,
+      "emit": 0
+    },
+    {
+      "key": "night",
+      "color": "171c2c",
+      "metal": 0.0,
+      "rough": 0.49,
+      "emit": 0
+    },
+    {
+      "key": "pearl",
+      "color": "e6dcc8",
+      "metal": 0.21,
+      "rough": 0.29,
+      "emit": 0
+    },
+    {
+      "key": "hardware",
+      "color": "c59451",
+      "metal": 0.84,
+      "rough": 0.26,
+      "emit": 0
+    },
+    {
+      "key": "platinum",
+      "color": "e2d4bf",
+      "metal": 0.0,
+      "rough": 0.64,
+      "emit": 0
+    },
+    {
+      "key": "ash",
+      "color": "a89174",
+      "metal": 0.0,
+      "rough": 0.68,
+      "emit": 0
+    },
+    {
+      "key": "flax",
+      "color": "c09460",
+      "metal": 0.0,
+      "rough": 0.61,
+      "emit": 0
+    },
+    {
+      "key": "fog",
+      "color": "66767b",
+      "metal": 0.05,
+      "rough": 0.59,
+      "emit": 0
+    },
+    {
+      "key": "olive",
+      "color": "49513d",
+      "metal": 0.0,
+      "rough": 0.65,
+      "emit": 0
+    },
+    {
+      "key": "bordeaux",
+      "color": "702536",
+      "metal": 0.0,
+      "rough": 0.52,
+      "emit": 0
+    },
+    {
+      "key": "cerulean",
+      "color": "215465",
+      "metal": 0.0,
+      "rough": 0.58,
+      "emit": 0
+    },
+    {
+      "key": "plum",
+      "color": "47314d",
+      "metal": 0.0,
+      "rough": 0.52,
+      "emit": 0
+    },
+    {
+      "key": "velvet",
+      "color": "590e22",
+      "metal": 0.0,
+      "rough": 0.48,
+      "emit": 0
+    },
+    {
+      "key": "trim",
+      "color": "711629",
+      "metal": 0.0,
+      "rough": 0.39,
+      "emit": 0
+    },
+    {
+      "key": "vanFace",
+      "color": "ffffff",
+      "metal": 0.0,
+      "rough": 0.61,
+      "emit": 0
+    },
+    {
+      "key": "porcelain",
+      "color": "b67d63",
+      "metal": 0.0,
+      "rough": 0.61,
+      "emit": 0
+    },
+    {
+      "key": "auburn",
+      "color": "611f15",
+      "metal": 0.0,
+      "rough": 0.57,
+      "emit": 0
+    },
+    {
+      "key": "strand",
+      "color": "8c3924",
+      "metal": 0.0,
+      "rough": 0.56,
+      "emit": 0
+    },
+    {
+      "key": "ink",
+      "color": "282127",
+      "metal": 0.0,
+      "rough": 0.7,
+      "emit": 0
+    },
+    {
+      "key": "hide",
+      "color": "543d2c",
+      "metal": 0.0,
+      "rough": 0.46,
+      "emit": 0
+    },
+    {
+      "key": "patch",
+      "color": "342c27",
+      "metal": 0.0,
+      "rough": 0.53,
+      "emit": 0
+    },
+    {
+      "key": "seam",
+      "color": "b59364",
+      "metal": 0.0,
+      "rough": 0.52,
+      "emit": 0
+    },
+    {
+      "key": "rib",
+      "color": "282523",
+      "metal": 0.0,
+      "rough": 0.7,
+      "emit": 0
+    },
+    {
+      "key": "coat",
+      "color": "272f37",
+      "metal": 0.0,
+      "rough": 0.66,
+      "emit": 0
+    },
+    {
+      "key": "graphite",
+      "color": "373a3b",
+      "metal": 0.28,
+      "rough": 0.35,
+      "emit": 0
+    },
+    {
+      "key": "void",
+      "color": "0c1014",
+      "metal": 0.0,
+      "rough": 0.64,
+      "emit": 0
+    },
+    {
+      "key": "iron",
+      "color": "43494a",
+      "metal": 0.64,
+      "rough": 0.42,
+      "emit": 0
+    },
+    {
+      "key": "steel",
+      "color": "93999d",
+      "metal": 0.8,
+      "rough": 0.32,
+      "emit": 0
+    },
+    {
+      "key": "chrome",
+      "color": "d6dddb",
+      "metal": 0.94,
+      "rough": 0.16,
+      "emit": 0
+    },
+    {
+      "key": "alloy",
+      "color": "a1a59c",
+      "metal": 0.76,
+      "rough": 0.27,
+      "emit": 0
+    },
+    {
+      "key": "tyre",
+      "color": "212020",
+      "metal": 0.0,
+      "rough": 0.59,
+      "emit": 0
+    },
+    {
+      "key": "tread",
+      "color": "292827",
+      "metal": 0.0,
+      "rough": 0.52,
+      "emit": 0
+    },
+    {
+      "key": "rubber",
+      "color": "201f20",
+      "metal": 0.0,
+      "rough": 0.51,
+      "emit": 0
+    },
+    {
+      "key": "scarlet",
+      "color": "b92b21",
+      "metal": 0.36,
+      "rough": 0.28,
+      "emit": 0
+    },
+    {
+      "key": "amber",
+      "color": "ff9537",
+      "metal": 0.0,
+      "rough": 0.18,
+      "emit": 3.0
+    },
+    {
+      "key": "redled",
+      "color": "ff3020",
+      "metal": 0.0,
+      "rough": 0.25,
+      "emit": 2.0
+    },
+    {
+      "key": "led",
+      "color": "ffead0",
+      "metal": 0.0,
+      "rough": 0.16,
+      "emit": 6.0
+    },
+    {
+      "key": "glass",
+      "color": "3b5866",
+      "metal": 0.65,
+      "rough": 0.1,
+      "emit": 0
+    },
+    {
+      "key": "linen",
+      "color": "dcdacf",
+      "metal": 0.0,
+      "rough": 0.5,
+      "emit": 0.45
+    },
+    {
+      "key": "leather",
+      "color": "302d2c",
+      "metal": 0.0,
+      "rough": 0.47,
+      "emit": 0
+    },
+    {
+      "key": "thread",
+      "color": "b39d82",
+      "metal": 0.0,
+      "rough": 0.55,
+      "emit": 0
+    },
+    {
+      "key": "canvas",
+      "color": "4c5658",
+      "metal": 0.07,
+      "rough": 0.55,
+      "emit": 0
+    },
+    {
+      "key": "utility",
+      "color": "a55727",
+      "metal": 0.5,
+      "rough": 0.26,
+      "emit": 0
+    },
+    {
+      "key": "pane",
+      "color": "263944",
+      "metal": 0.44,
+      "rough": 0.105,
+      "emit": 0
+    },
+    {
+      "key": "printSpeed",
+      "color": "ffffff",
+      "metal": 0.0,
+      "rough": 0.45,
+      "emit": 0.65
+    },
+    {
+      "key": "printTach",
+      "color": "ffffff",
+      "metal": 0.0,
+      "rough": 0.45,
+      "emit": 0.65
+    },
+    {
+      "key": "printPlate",
+      "color": "ffffff",
+      "metal": 0.0,
+      "rough": 0.3,
+      "emit": 0
+    },
+    {
+      "key": "printDash",
+      "color": "ffffff",
+      "metal": 0.0,
+      "rough": 0.28,
+      "emit": 1.0
+    },
+    {
+      "key": "printName",
+      "color": "ffffff",
+      "metal": 0.0,
+      "rough": 0.4,
+      "emit": 0
+    }
+  ]
+}
