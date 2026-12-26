@@ -12,7 +12,7 @@ VESTIGE: The Ones We COULDN'T Save için Unity geliştiricisi, teknik sanatçı 
 
 ## 2. Paket ve ön kontrol
 
-Unity projesi depo kökünde. Çalıştırmak için harici ZIP gerekmez. Kaynak paftaları ve çevrimdışı inceleme galerisi depoya dahil edilmedi. Görsel referansa ihtiyaç varsa özgün materyali iste. Önizleme dosyalarını Assets içine kopyalama.
+Unity projesi depo kökünde. Çalıştırmak için harici ZIP gerekmez. Özgün senaryo ve 165 referans görsel [docs/plan](plan/00_OKU/VESTIGE_TAM_OYUN_PROMPTU.md) klasöründe. Çevrimdışı inceleme galerisi depoya dahil edilmedi. Önizleme dosyalarını Assets içine kopyalama.
 
 Önce [README](../README.md), [test kaydı](TESTLER.md), [kaynaklar](KAYNAKLAR.md) ve varsa AGENTS.md dosyalarını incele. İki arkadaşın kimlikleri onaylandı. Karakterleri mevcut operasyon ekibiyle değiştirme.
 
